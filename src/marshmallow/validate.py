@@ -124,7 +124,7 @@ class URL(Validator):
                     + _UNICODE_LETTERS
                     + r"-]*[A-Z0-9"
                     + _UNICODE_LETTERS
-                    + r"]\.?)"
+                    + r"])\.?)"
                 ),
                 # or the special string 'localhost'
                 r"localhost",

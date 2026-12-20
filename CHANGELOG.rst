@@ -14,6 +14,12 @@ Features:
 - Catch overflow inputs in `_TemporalField` (timestamp and RFC formats)
   (:pr:`3141`).
 
+Bug fixes:
+
+- Reject a leading or trailing hyphen in the final domain label in
+  `URL <marshmallow.validate.URL>` and `Email <marshmallow.validate.Email>`
+  validators (:pr:`3151`).
+
 4.4.0 (2026-11-03)
 ------------------
 
